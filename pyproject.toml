@@ -1,0 +1,14 @@
+[project]
+name = "nvidia-genai-client"
+version = "0.1.0"
+description = "A lightweight requests wrapper mimicking Google GenAI syntax for NVIDIA NIM."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic",
+    "requests",
+]
+
+[build-system]
+requires = ["uv_build>=0.8.6,<0.9.0"]
+build-backend = "uv_build"

@@ -1,0 +1,10 @@
+# .gitignore
+
+.venv/
+venv/
+dist/
+src/nvidia_genai_client/__pycache__/
+*.pyc
+test.py
+test_run.py
+.env
